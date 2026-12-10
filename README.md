@@ -6,7 +6,7 @@ building across **microcontrollers, custom PCBs & silicon**
 
 I like building things to understand how they work.
 
-[![Skills](https://skillicons.dev/icons?i=c,cpp,python,arduino,git,github,linux,vscode)](https://skillicons.dev)
+[![Skills](https://skillicons.dev/icons?i=,cpp,python,arduino,git,github,linux,vscode)](https://skillicons.dev)
 
 ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
 ![KiCad](https://img.shields.io/badge/KiCad-314CB0?style=flat-square&logo=kicad&logoColor=white)
