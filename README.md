@@ -1,15 +1,8 @@
 # Hey, I'm Shreyas
 ---
-🎓 Electronics & Telecommunications Undergraduate  
-⚡ Interested in Analog Circuit Design, VLSI & Embedded Systems  
-💻 Exploring Digital Design, Verilog, LTspice & System Architecture  
+I build things at the intersection of hardware and software, primarily embedded systems, digital design, PCB development and open-source silicon.
 
+Currently exploring the journey from microcontrollers to silicon, one project at a time.
 
-## Watashi no interests
-- **RTL design & verification (Verilog)**
-- **EDA Tools**
-- **PCB Design**
-
-## 
-  
+*From bits to boards to silicon.*
 
