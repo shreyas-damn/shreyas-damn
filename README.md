@@ -13,3 +13,5 @@ I like building things to understand how they work.
 ![Yosys](https://img.shields.io/badge/Yosys-444444?style=flat-square)
 ![OpenROAD](https://img.shields.io/badge/OpenROAD-444444?style=flat-square)
 ![OpenLane](https://img.shields.io/badge/OpenLane-444444?style=flat-square)
+![Verilog](https://img.shields.io/badge/Verilog-8B0000?style=for-the-badge)
+![SystemVerilog](https://img.shields.io/badge/SystemVerilog-8B0000?style=for-the-badge)
