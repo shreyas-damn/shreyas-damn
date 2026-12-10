@@ -15,3 +15,13 @@ I like building things to understand how they work.
 ![OpenLane](https://img.shields.io/badge/OpenLane-444444?style=flat-square)
 ![Verilog](https://img.shields.io/badge/Verilog-8B0000?style=for-the-badge)
 ![SystemVerilog](https://img.shields.io/badge/SystemVerilog-8B0000?style=for-the-badge)
+
+A few things about me
+
+Building embedded systems and custom hardware.
+
+Exploring the world of open-source silicon and RISC-V.
+
+Interested in everything from low-level firmware to physical chip design.
+
+Enjoy experimenting, breaking things, and learning by doing.
