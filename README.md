@@ -8,7 +8,7 @@ I like building things to understand how they work.
 
 ### Languages & Development
 
-[![Skills](https://skillicons.dev/icons?i=c,cpp,python,arduino,git,github,linux,vscode)](https://skillicons.dev)
+[![Skills](https://skillicons.dev/icons?i=cpp,python,arduino,git,github,linux,vscode)](https://skillicons.dev)
 
 ### Hardware & EDA
 
